@@ -15,7 +15,7 @@ SQLite(RDB)を簡単に利用するためのO/Rマッパーです
 ### NSManagedObjectModel<br>
 ### [NSManagedObjectContext](https://github.com/k-moto/ios-coredata-nsmanagedobjectcontext-demo)<br>
 ### [NSManagedObject](https://github.com/k-moto/ios-coredata-nsmanagedobject-demo)<br>
-### NSRelationshipDescription<br>
+### [NSRelationshipDescription](https://github.com/k-moto/ios-coredata-nsrelationshipdescription-demo)<br>
 ### NSPersistentStoreCoordinator<br>
 
 ## 使い方
