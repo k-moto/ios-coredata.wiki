@@ -18,7 +18,7 @@ SQLite(RDB)を簡単に利用するためのO/Rマッパーです
 ### [NSRelationshipDescription](https://github.com/k-moto/ios-coredata-nsrelationshipdescription-demo)<br>
 ### NSPersistentStoreCoordinator<br>
 
-## 使う準備
+## CoreDataを使う準備
 ①プロジェクトを作成する時に、「UseCoreData」にチェックをつける<br>
 ![coredata1](wiki/image/coredata1.png)<br><br>
 ②プロジェクト内に「プロジェクト名.xcdatamodeld」というファイルが生成されており、<br>
