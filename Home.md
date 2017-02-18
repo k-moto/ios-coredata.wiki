@@ -25,7 +25,7 @@ SQLite(RDB)を簡単に利用するためのO/Rマッパーです
 ③Attributesの+ボタンを押下し、Attributeを追加する。<br>
 　追加したAttributeの型を指定する。<br>
 ④classのModuleを「Current Product Module」に、<br>
- Codegenを「Manual/None」に変更する。<br>
+　Codegenを「Manual/None」に変更する。<br>
 ⑤Editor > Create NSManagedObject Subclass... を選択する。<br>
 
 
