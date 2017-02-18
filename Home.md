@@ -12,11 +12,23 @@ SQLite(RDB)を簡単に利用するためのO/Rマッパーです
 | Attribute | カラム（一列） |
 
 ## 関連クラス
-### NSManagedObjectModel<br>
+### [NSManagedObjectModel](https://github.com/k-moto/ios-coredata-nsmanagedobjectmodel-demo)<br>
 ### [NSManagedObjectContext](https://github.com/k-moto/ios-coredata-nsmanagedobjectcontext-demo)<br>
 ### [NSManagedObject](https://github.com/k-moto/ios-coredata-nsmanagedobject-demo)<br>
 ### [NSRelationshipDescription](https://github.com/k-moto/ios-coredata-nsrelationshipdescription-demo)<br>
 ### NSPersistentStoreCoordinator<br>
 
-## 使い方
+## 使う準備
+①プロジェクトを作成する時に、「UseCoreData」にチェックをつける・
+②プロジェクト内に「プロジェクト名.xcdatamodeld」というファイルが生成されており、
+　表示すると最下部に「AddEntity」ボタンを押下し、Entityを追加する
+③Attributesの+ボタンを押下し、Attributeを追加する。
+　追加したAttributeの型を指定する。
+④classのModuleを「Current Product Module」に、
+ Codegenを「Manual/None」に変更する。
+⑤Editor > Create NSManagedObject Subclass... を選択する。
+
+
+
+
 
