@@ -20,18 +20,18 @@ SQLite(RDB)を簡単に利用するためのO/Rマッパーです
 
 ## 使う準備
 ①プロジェクトを作成する時に、「UseCoreData」にチェックをつける<br>
-![coredata1](wiki/images/coredata1.png)
+![coredata1](wiki/image/coredata1.png)<br>
 ②プロジェクト内に「プロジェクト名.xcdatamodeld」というファイルが生成されており、<br>
 　表示すると最下部に「AddEntity」ボタンを押下し、Entityを追加する<br>
-![coredata2](wiki/images/coredata2.png)
+![coredata2](wiki/image/coredata2.png)<br>
 ③Attributesの+ボタンを押下し、Attributeを追加する。<br>
 　追加したAttributeの型を指定する。<br>
-![coredata3](wiki/images/coredata3.png)
+![coredata3](wiki/image/coredata3.png)<br>
 ④classのModuleを「Current Product Module」に、<br>
 　Codegenを「Manual/None」に変更する。<br>
-![coredata4](wiki/images/coredata4.png)
+![coredata4](wiki/image/coredata4.png)<br>
 ⑤Editor > Create NSManagedObject Subclass... を選択する。<br>
-![coredata5](wiki/images/coredata5.png)
+![coredata5](wiki/image/coredata5.png)<br>
 
 
 
