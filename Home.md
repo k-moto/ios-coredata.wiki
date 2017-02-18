@@ -19,14 +19,14 @@ SQLite(RDB)を簡単に利用するためのO/Rマッパーです
 ### NSPersistentStoreCoordinator<br>
 
 ## 使う準備
-①プロジェクトを作成する時に、「UseCoreData」にチェックをつける・
-②プロジェクト内に「プロジェクト名.xcdatamodeld」というファイルが生成されており、
-　表示すると最下部に「AddEntity」ボタンを押下し、Entityを追加する
-③Attributesの+ボタンを押下し、Attributeを追加する。
-　追加したAttributeの型を指定する。
-④classのModuleを「Current Product Module」に、
- Codegenを「Manual/None」に変更する。
-⑤Editor > Create NSManagedObject Subclass... を選択する。
+①プロジェクトを作成する時に、「UseCoreData」にチェックをつける<br>
+②プロジェクト内に「プロジェクト名.xcdatamodeld」というファイルが生成されており、<br>
+　表示すると最下部に「AddEntity」ボタンを押下し、Entityを追加する<br>
+③Attributesの+ボタンを押下し、Attributeを追加する。<br>
+　追加したAttributeの型を指定する。<br>
+④classのModuleを「Current Product Module」に、<br>
+ Codegenを「Manual/None」に変更する。<br>
+⑤Editor > Create NSManagedObject Subclass... を選択する。<br>
 
 
 
