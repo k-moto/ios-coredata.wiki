@@ -20,7 +20,7 @@ SQLite(RDB)を簡単に利用するためのO/Rマッパーです
 
 ## CoreDataを使う準備
 ①プロジェクトを作成する時に、「UseCoreData」にチェックをつける<br>
-![coredata1](wiki/image/coredata11.png)<br><br>
+![coredata1](wiki/image/coredata1.png)<br><br>
 ②プロジェクト内に「プロジェクト名.xcdatamodeld」というファイルが生成されており、<br>
 　表示すると最下部に「AddEntity」ボタンを押下し、Entityを追加する<br>
 ![coredata2](wiki/image/coredata2.png)<br><br>
